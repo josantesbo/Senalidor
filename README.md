@@ -40,7 +40,7 @@ El primer commit es del 22 de octubre de 2026. Esa versión ya importaba registr
 
 ### Primeras experiencias
 
-Aunque Señalidor no está autorizado para uso clínico, el Dr. Fausto ya lo ha usado junto con Isac para analizar electrocardiogramas. Los resultados fueron los que esperaban, y ambos están encantados y sorprendidos con el programa.
+Aunque Señalidor no está autorizado para uso clínico, el Dr. Fausto ya lo ha usado junto con Isac para analizar electrocardiogramas con fines de investigación. Los resultados fueron los que esperaban, y ambos están encantados y sorprendidos con el programa.
 
 Es su experiencia de uso, contada por el autor. No sustituye la validación formal, que sigue pendiente.
 
