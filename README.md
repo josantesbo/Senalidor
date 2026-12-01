@@ -32,11 +32,17 @@
 
 ## Cómo nació
 
-Señalidor se hizo para el Laboratorio de Farmacia Clínica del Dr. Jose Gustavo Lopez y Lopez. El laboratorio exporta sus registros de LabChart 7 como texto y anota las mediciones en hojas de Excel, donde no quedan guardados los eventos ni los límites con los que se obtuvo cada número.
+Señalidor nació en el Laboratorio de Farmacia Clínica del Dr. Jose Gustavo Lopez y Lopez, para apoyar al M.C. Fausto Atonal Flores, el Dr. Fausto: la idea era ayudarlo a leer mejor y más rápido los electrocardiogramas.
 
-Señalidor mantiene unidos el número y la señal. Guarda qué canal se midió, con qué parámetros, qué se corrigió a mano y qué falta por revisar. Si algo no se puede medir, la celda queda vacía.
+El laboratorio exporta sus registros de LabChart 7 como texto y anota las mediciones en hojas de Excel, donde no quedan guardados los eventos ni los límites con los que se obtuvo cada número. Señalidor mantiene unidos el número y la señal. Guarda qué canal se midió, con qué parámetros, qué se corrigió a mano y qué falta por revisar. Si algo no se puede medir, la celda queda vacía.
 
 El primer commit es del 22 de octubre de 2026. Esa versión ya importaba registros, medía respuestas evocadas y detectaba latidos. La 1.0.0 llegó el 20 de noviembre. Al usar la 1.1.1, Isac encontró que un marcador puesto a mano aparecía en la gráfica sin entrar en la medición; la 1.2.0 corrigió las tres causas.
+
+### Primeras experiencias
+
+Aunque Señalidor no está autorizado para uso clínico, el Dr. Fausto ya lo ha usado junto con Isac para analizar electrocardiogramas. Los resultados fueron los que esperaban, y ambos están encantados y sorprendidos con el programa.
+
+Es su experiencia de uso, contada por el autor. No sustituye la validación formal, que sigue pendiente.
 
 ### El logotipo
 
