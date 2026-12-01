@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Señalidor (M02): un solo trazo que es a la vez latido (onda P y complejo QRS) y silueta de la rata de
+       laboratorio (lomo, hocico y vientre). Evolución del símbolo de N02 (rata con cola-señal). Fondo #0f3d5e,
+       trazo #3ddbc4, ojo #ffffff. El símbolo anterior queda en el historial de Git (N02–M01). -->
+  <rect width="256" height="256" rx="56" fill="#0f3d5e"/>
+  <path d="M 26 156 H 46 Q 54 142 62 156 H 70 L 77 166 L 89 72 L 101 186 L 109 156 H 116
+           C 122 118 160 98 196 112 L 230 136 Q 234 141 228 143 L 210 145 C 200 164 172 170 146 166"
+        fill="none" stroke="#3ddbc4" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="190" cy="104" r="11" fill="none" stroke="#3ddbc4" stroke-width="8"/>
+  <circle cx="211" cy="127" r="5.5" fill="#ffffff"/>
+</svg>

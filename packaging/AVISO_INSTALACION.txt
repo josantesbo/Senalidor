@@ -1,0 +1,27 @@
+﻿SEÑALIDOR
+Analizador electrofisiológico desarrollado para el Laboratorio de Farmacia Clínica
+
+Aviso de uso
+
+1. Señalidor es software de investigación. No es un dispositivo médico ni una herramienta de diagnóstico
+   clínico, y sus informes no son certificados clínicos.
+
+2. Es una versión de desarrollo. La mayoría de las mediciones solo se han verificado con señales
+   sintéticas. La derivada (mínimos cuadrados, ventana 3) y la integral (suma de puntos por intervalo)
+   concuerdan con LabChart 7 en dos registros reales. Nada de esto constituye una validación
+   experimental: revise cada resultado y su estado (automática, corregida, pendiente de revisión,
+   no disponible).
+
+3. El programa no modifica los archivos de origen: los importa como datos de solo lectura y registra
+   su huella SHA-256. Los proyectos (.efproj), la configuración (%APPDATA%\efanalyzer) y la caché
+   (%LOCALAPPDATA%\efanalyzer) no se borran al desinstalar.
+
+4. El programa se relaciona con el Laboratorio de Farmacia Clínica. No declara patrocinio, certificación
+   ni aprobación institucional. La atribución legal definitiva está pendiente.
+
+5. El ejecutable no está firmado digitalmente: Windows puede mostrar una advertencia de SmartScreen.
+
+6. Bibliotecas de terceros incluidas: Python (PSF), PySide6 / Qt (LGPL v3), pyqtgraph (MIT), NumPy (BSD),
+   SciPy (BSD), openpyxl (MIT). Detalles en documentacion\LICENCIAS_TERCEROS.md.
+
+Al continuar, acepta usar el programa con estas condiciones.

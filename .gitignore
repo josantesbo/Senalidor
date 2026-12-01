@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.efproj.tmp
+*.efproj.bak
+tools/watchdog_parada.log
+datos_sinteticos/largos/
+salidas/
+packaging/efanalyzer.ico
+packaging/version_info.txt
+tools/watchdog_n02.log
+packaging/senalidor.ico
+packaging/instalador_lateral.bmp
+packaging/instalador_pequeno.bmp
+tools/watchdog_n03.log
+tools/watchdog_n05.log
+
+# Datos humanos (N06): nunca versionar registros de pacientes ni sus copias
+ekg humanos/
+*correspondencia*.csv
+efanalyzer/_build_stamp.py
+# R1: claves públicas EFÍMERAS de las compilaciones de prueba del actualizador (nunca en Git)
+efanalyzer/update/_claves_confianza.py
