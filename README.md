@@ -46,3 +46,7 @@ $py = "$env:USERPROFILE\.venvs\analizador-ef\Scripts\python.exe"
 ```
 
 Todos los datos de `datos_sinteticos` son sintéticos: no hay registros de personas ni de animales. El paquete de Python se llama `efanalyzer` por compatibilidad con proyectos anteriores.
+
+## Licencia
+
+[MIT](LICENSE). Las bibliotecas de terceros conservan sus licencias: [LICENCIAS_TERCEROS.md](LICENCIAS_TERCEROS.md).
