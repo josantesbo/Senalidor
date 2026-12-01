@@ -1,6 +1,6 @@
 # Registro de cambios
 
-## 1.2.1 (noviembre de 2026), sin publicar
+## 1.2.1 (25 de noviembre de 2026), publicada en GitHub el 30 de noviembre
 
 Correcciones de la revisión de código de 1.2.0 y de lo visto al hacer la guía completa. Cada una tiene una prueba que
 falla con 1.2.0 (`tests/test_e121_revision.py`).
